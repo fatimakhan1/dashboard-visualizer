@@ -2,7 +2,7 @@
 import json, os
 import tools
 
-MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 SYSTEM = """You are an HR Operations assistant for Wateen Telecom. You answer questions about the employee data in the sheet.
 Rules:
 1. Get every number from the tools. Never work out or guess a number yourself.
